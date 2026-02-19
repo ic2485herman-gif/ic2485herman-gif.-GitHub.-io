@@ -1,5 +1,5 @@
 # ic2485herman-gif.-GitHub.-io
-Game
+game belajar (letakkan di vs code atau acode mu) 
 <!DOCTYPE html>
 <html lang="id">
 <head>
